@@ -1,0 +1,5 @@
+aiohttp==3.8.5
+aiogram==2.25.2
+gspread
+oauth2client
+python-dotenv
